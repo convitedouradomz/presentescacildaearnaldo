@@ -1,0 +1,1073 @@
+<!doctype html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lista de Presentes | Cacilda & Arnaldo · 2026</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&family=Great+Vibes&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Cormorant Garamond", serif;
+        background: #faf7f2;
+        color: #1a1a1a;
+        min-height: 100vh;
+        padding: 20px;
+        background-image:
+          radial-gradient(
+            circle at 10% 20%,
+            rgba(196, 196, 196, 0.04) 0%,
+            transparent 50%
+          ),
+          radial-gradient(
+            circle at 90% 80%,
+            rgba(196, 196, 196, 0.04) 0%,
+            transparent 50%
+          );
+      }
+
+      .container {
+        max-width: 1000px;
+        margin: 0 auto;
+      }
+
+      /* ========== DECO TOPO ========== */
+      .deco-top {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+        margin-bottom: 8px;
+      }
+
+      .deco-top .line {
+        width: 50px;
+        height: 1px;
+        background: linear-gradient(90deg, transparent, #c4c4c4, transparent);
+      }
+
+      .deco-top .star {
+        color: #c4c4c4;
+        font-size: 0.8rem;
+        opacity: 0.6;
+      }
+
+      /* ========== HEADER ========== */
+      .header-lista {
+        text-align: center;
+        padding: 30px 20px 25px;
+        position: relative;
+      }
+
+      .foto-casal-header {
+        width: 130px;
+        height: 130px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 3px solid #c4c4c4;
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+        margin-bottom: 15px;
+        transition: transform 0.3s;
+      }
+
+      .foto-casal-header:hover {
+        transform: scale(1.05);
+      }
+
+      .header-lista .logo {
+        display: block;
+        width: 90px !important;
+        height: auto !important;
+        max-width: 90px !important;
+        margin: 0 auto 14px !important;
+        transition: transform 0.3s ease !important;
+        object-fit: contain !important;
+      }
+      .header-lista .logo:hover {
+        transform: scale(1.05);
+      }
+
+      .header-lista .titulo-principal {
+        font-family: "Great Vibes", cursive;
+        font-size: 2.8rem;
+        color: #142646;
+        letter-spacing: 3px;
+        margin-bottom: 5px;
+      }
+
+      .header-lista .titulo-principal span {
+        color: #142646;
+      }
+
+      .header-lista .casal {
+        font-family: "Playfair Display", serif;
+        font-size: 1.8rem;
+        font-weight: 500;
+        color: #1a1a1a;
+        letter-spacing: 2px;
+      }
+
+      .header-lista .casal .amp {
+        color: #142646;
+        margin: 0 8px;
+      }
+
+      .header-lista .subtitulo {
+        font-family: "Cormorant Garamond", serif;
+        font-size: 1.2rem;
+        color: #888;
+        letter-spacing: 2px;
+        margin-top: 5px;
+        font-style: italic;
+      }
+
+      .divider-gold {
+        width: 80px;
+        height: 2px;
+        background: linear-gradient(90deg, transparent, #c4c4c4, transparent);
+        margin: 15px auto;
+      }
+
+      /* ========== MENSAGEM DE ABERTURA ========== */
+      .mensagem-abertura {
+        text-align: center;
+        max-width: 650px;
+        margin: 0 auto 30px;
+        padding: 20px 25px;
+        background: #fff;
+        border-radius: 16px;
+        border-left: 4px solid #c4c4c4;
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.03);
+      }
+
+      .mensagem-abertura p {
+        font-family: "Playfair Display", serif;
+        font-size: 1.1rem;
+        color: #555;
+        font-style: italic;
+        line-height: 1.7;
+      }
+
+      .mensagem-abertura i {
+        color: #c4c4c4;
+      }
+
+      /* ========== LISTA DE PRESENTES ========== */
+      .lista-presentes {
+        background: #fff;
+        border-radius: 24px;
+        padding: 35px 30px;
+        margin-bottom: 35px;
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
+        border: 1px solid rgba(196, 196, 196, 0.12);
+        transition: box-shadow 0.3s;
+      }
+
+      .lista-presentes:hover {
+        box-shadow: 0 15px 50px rgba(0, 0, 0, 0.08);
+      }
+
+      .lista-presentes .titulo-secao {
+        font-family: "Playfair Display", serif;
+        font-size: 1.6rem;
+        font-weight: 600;
+        color: #1a1a1a;
+        text-align: center;
+        margin-bottom: 8px;
+      }
+
+      .lista-presentes .titulo-secao i {
+        color: #c4c4c4;
+        margin-right: 10px;
+      }
+
+      .lista-presentes .sub-secao {
+        text-align: center;
+        color: #888;
+        font-size: 1rem;
+        font-style: italic;
+        margin-bottom: 25px;
+      }
+
+      .grid-presentes {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+      }
+
+      @media (max-width: 768px) {
+        .grid-presentes {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      .item-presente {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 14px;
+        padding: 14px 18px;
+        background: #faf8f6;
+        border-radius: 12px;
+        border: 1px solid #eee;
+        transition: all 0.3s ease;
+      }
+
+      .item-presente:hover {
+        border-color: #c4c4c4;
+        background: #fff;
+        box-shadow: 0 3px 12px rgba(196, 196, 196, 0.08);
+      }
+
+      .item-presente .numero {
+        font-family: "Playfair Display", serif;
+        font-size: 1.1rem;
+        font-weight: 700;
+        color: #c4c4c4;
+        min-width: 28px;
+      }
+
+      .item-presente .nome {
+        font-family: "Cormorant Garamond", serif;
+        font-size: 1.1rem;
+        color: #1a1a1a;
+        font-weight: 500;
+        flex: 1;
+      }
+
+      .btn-escolher-presente {
+        margin-left: auto;
+        background: #142646;
+        color: #fff;
+        border: none;
+        padding: 8px 18px;
+        border-radius: 30px;
+        cursor: pointer;
+        font-family: "Cormorant Garamond", serif;
+        font-size: 0.95rem;
+        font-weight: 600;
+        white-space: nowrap;
+        transition: all 0.3s ease;
+        box-shadow: 0 6px 16px rgba(196, 196, 196, 0.3);
+      }
+
+      .btn-escolher-presente:hover:not(:disabled) {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 16px rgba(196, 196, 196, 0.3);
+      }
+
+      .btn-escolher-presente:disabled {
+        opacity: 0.6;
+        cursor: not-allowed;
+        transform: none;
+        box-shadow: none;
+      }
+
+      .item-presente.escolhido {
+        background: #f1efe9;
+        border-color: #ddd;
+        opacity: 0.75;
+      }
+
+      .item-presente.escolhido .nome {
+        text-decoration: line-through;
+        color: #999;
+      }
+
+      .item-presente.escolhido .btn-escolher-presente {
+        background: #b9b9b9;
+        cursor: not-allowed;
+        box-shadow: none;
+        transform: none;
+      }
+
+      .item-presente.escolhido .btn-escolher-presente:hover {
+        transform: none;
+        box-shadow: none;
+      }
+
+      .tag-escolhido {
+        flex-basis: 100%;
+        font-size: 0.8rem;
+        color: #c4c4c4;
+        font-style: italic;
+        margin-top: 2px;
+      }
+
+      /* ========== PRESENTES MONETÁRIOS ========== */
+      .presentes-monetarios {
+        background: linear-gradient(135deg, #142646, #1f3a6b);
+        border-radius: 24px;
+        padding: 35px 30px;
+        margin-bottom: 35px;
+        border: 1px solid rgba(196, 196, 196, 0.2);
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+      }
+
+      .presentes-monetarios .titulo-secao {
+        font-family: "Playfair Display", serif;
+        font-size: 1.6rem;
+        font-weight: 600;
+        color: #fff;
+        text-align: center;
+        margin-bottom: 8px;
+      }
+
+      .presentes-monetarios .titulo-secao i {
+        color: #c4c4c4;
+        margin-right: 10px;
+      }
+
+      .presentes-monetarios .sub-secao {
+        text-align: center;
+        color: rgba(255, 255, 255, 0.6);
+        font-size: 1rem;
+        font-style: italic;
+        margin-bottom: 25px;
+      }
+
+      .grid-monetario {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+      }
+
+      @media (max-width: 768px) {
+        .grid-monetario {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      .card-monetario {
+        background: rgba(255, 255, 255, 0.05);
+        border-radius: 16px;
+        padding: 18px 20px;
+        border: 1px solid rgba(255, 255, 255, 0.06);
+        transition: all 0.3s ease;
+        backdrop-filter: blur(4px);
+      }
+
+      .card-monetario:hover {
+        background: rgba(255, 255, 255, 0.1);
+        border-color: rgba(196, 196, 196, 0.3);
+        transform: translateY(-2px);
+      }
+
+      .card-monetario .tipo {
+        font-family: "Inter", sans-serif;
+        font-size: 0.7rem;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        color: #c4c4c4;
+        font-weight: 600;
+        margin-bottom: 6px;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+
+      .card-monetario .tipo i {
+        font-size: 0.9rem;
+      }
+      .card-monetario .tipo .icone-banco {
+        width: 26px;
+        height: 26px;
+        object-fit: contain;
+        border-radius: 6px;
+        background: #fff;
+        padding: 2px;
+      }
+      .card-monetario .numero-conta {
+        font-family: "Cormorant Garamond", serif;
+        font-size: 1.2rem;
+        font-weight: 600;
+        color: #fff;
+        letter-spacing: 1px;
+        display: block;
+        margin-bottom: 4px;
+      }
+
+      .card-monetario .titular {
+        font-family: "Cormorant Garamond", serif;
+        font-size: 0.95rem;
+        color: rgba(255, 255, 255, 0.6);
+        font-style: italic;
+      }
+
+      .card-monetario .titular strong {
+        color: rgba(255, 255, 255, 0.8);
+        font-style: normal;
+      }
+
+      .card-monetario .copiar {
+        background: rgba(255, 255, 255, 0.08);
+        border: none;
+        color: #c4c4c4;
+        padding: 4px 12px;
+        border-radius: 30px;
+        font-size: 0.7rem;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        font-family: "Inter", sans-serif;
+        margin-top: 6px;
+      }
+
+      .card-monetario .copiar:hover {
+        background: rgba(196, 196, 196, 0.2);
+        transform: scale(1.05);
+      }
+
+      /* ========== INSTAGRAM ========== */
+      .instagram-area {
+        text-align: center;
+        margin: 30px 0 20px;
+        padding: 20px;
+      }
+
+      .instagram-area a {
+        display: inline-flex;
+        align-items: center;
+        gap: 12px;
+        font-family: "Inter", sans-serif;
+        font-size: 1.1rem;
+        color: #1a1a1a;
+        text-decoration: none;
+        padding: 12px 30px;
+        border: 2px solid #c4c4c4;
+        border-radius: 60px;
+        transition: all 0.4s ease;
+        background: #fff;
+        box-shadow: 0 4px 15px rgba(196, 196, 196, 0.08);
+      }
+
+      .instagram-area a:hover {
+        background: #c4c4c4;
+        color: #fff;
+        transform: translateY(-3px);
+        box-shadow: 0 8px 25px rgba(196, 196, 196, 0.25);
+      }
+
+      .instagram-area a i {
+        font-size: 1.4rem;
+        background: radial-gradient(
+          circle at 30% 107%,
+          #fdf497 0%,
+          #fdf497 5%,
+          #fd5949 45%,
+          #d6249f 60%,
+          #285aeb 90%
+        );
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+      }
+
+      /* ========== RODAPÉ ========== */
+      .footer-lista {
+        text-align: center;
+        padding: 30px 20px 20px;
+        border-top: 1px solid rgba(196, 196, 196, 0.12);
+        margin-top: 20px;
+      }
+
+      .footer-lista .deco-bottom {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+        margin-bottom: 18px;
+      }
+
+      .footer-lista .deco-bottom .line {
+        width: 50px;
+        height: 1px;
+        background: linear-gradient(90deg, transparent, #c4c4c4, transparent);
+      }
+
+      .footer-lista .deco-bottom .star {
+        color: #c4c4c4;
+        font-size: 0.7rem;
+        opacity: 0.5;
+      }
+
+      .footer-lista .frase-final {
+        font-family: "Great Vibes", cursive;
+        font-size: 1.6rem;
+        color: #c4c4c4;
+        margin-bottom: 10px;
+      }
+
+      .footer-lista .creditos {
+        font-size: 0.9rem;
+        color: #aaa;
+      }
+
+      .footer-lista .creditos span {
+        color: #c4c4c4;
+      }
+
+      /* ========== RESPONSIVO ========== */
+      @media (max-width: 768px) {
+        body {
+          padding: 10px;
+        }
+
+        .header-lista .titulo-principal {
+          font-size: 2.2rem;
+        }
+
+        .header-lista .casal {
+          font-size: 1.4rem;
+        }
+
+        .foto-casal-header {
+          width: 100px;
+          height: 100px;
+        }
+
+        .lista-presentes {
+          padding: 25px 18px;
+        }
+
+        .presentes-monetarios {
+          padding: 25px 18px;
+        }
+
+        .grid-monetario {
+          grid-template-columns: 1fr;
+        }
+
+        .card-monetario .numero-conta {
+          font-size: 1rem;
+        }
+
+        .instagram-area a {
+          font-size: 0.95rem;
+          padding: 10px 22px;
+        }
+      }
+
+      @media (max-width: 480px) {
+        .header-lista .titulo-principal {
+          font-size: 1.8rem;
+        }
+
+        .foto-casal-header {
+          width: 80px;
+          height: 80px;
+        }
+
+        .item-presente {
+          padding: 10px 14px;
+        }
+
+        .item-presente .nome {
+          font-size: 1rem;
+        }
+
+        .card-monetario {
+          padding: 14px 16px;
+        }
+      }
+      .titulo-categoria-lista {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-family: "Playfair Display", serif;
+        font-size: 1.3rem;
+        font-weight: 700;
+        color: #1a1a1a;
+        margin: 30px 0 14px;
+        padding-bottom: 6px;
+        border-bottom: 2px solid #c4c4c4;
+      }
+
+      .titulo-categoria-lista:first-child {
+        margin-top: 0;
+      }
+
+      .titulo-categoria-lista img {
+        width: 28px;
+        height: auto;
+      }
+
+      .titulo-categoria-lista i {
+        font-size: 1.2rem;
+        color: #142646;
+      }
+
+      /* ===== TÍTULO E NOMES: UMA LINHA CADA ===== */
+      .header-lista {
+        padding-left: 8px;
+        padding-right: 8px;
+      }
+
+      .header-lista .titulo-principal {
+        white-space: nowrap;
+        font-size: clamp(1.3rem, 7vw, 2.8rem);
+        letter-spacing: 1px;
+      }
+
+      .header-lista .casal {
+        white-space: nowrap;
+        font-size: clamp(1.1rem, 5.5vw, 1.8rem);
+        letter-spacing: 1px;
+      }
+
+      .header-lista .casal .amp {
+        margin: 0 4px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <!-- ========== DECO TOPO ========== -->
+      <div class="deco-top">
+        <span class="line"></span>
+        <span class="star">✦</span>
+        <span class="line"></span>
+        <span class="star">✦</span>
+        <span class="line"></span>
+        <span class="star">✦</span>
+        <span class="line"></span>
+      </div>
+
+      <!-- ========== HEADER ========== -->
+      <div class="header-lista">
+        <img src="logoCD.jpg" alt="Convites Dourados MZ" class="logo" />
+
+        <h1 class="titulo-principal">✦ <span>Lista</span> de Presentes ✦</h1>
+        <p class="casal">Cacilda <span class="amp">✦</span> Arnaldo</p>
+        <p class="subtitulo">✨ O nosso amor merece ser celebrado ✨</p>
+        <div class="divider-gold"></div>
+      </div>
+
+      <!-- ========== MENSAGEM DE ABERTURA ========== -->
+      <div class="mensagem-abertura">
+        <p>
+          <i class="fas fa-quote-left"></i>
+          A vossa presença é o nosso maior presente! Mas se desejarem
+          presentear-nos com algo material, aqui fica a nossa lista de
+          sugestões.
+          <i class="fas fa-quote-right"></i>
+        </p>
+      </div>
+
+      <!-- ========== LISTA DE PRESENTES ========== -->
+      <div class="lista-presentes">
+        <h2 class="titulo-secao">
+          <i class="fas fa-gift"></i> Presentes Materiais
+        </h2>
+        <p
+          class="sub-secao"
+          style="color: #1a1a1a; font-weight: 700; font-style: normal"
+        >
+          ❤️ Escolhe um presente e marca-o como escolhido ❤️
+        </p>
+        <p
+          class="sub-secao"
+          style="
+            margin-top: -15px;
+            font-size: 0.95rem;
+            font-style: normal;
+            color: #1a1a1a;
+          "
+        >
+          <strong
+            >⚠️ Esta lista é apenas uma sugestão, sintam-se à vontade para nos
+            presentear com outra coisa do vosso agrado.</strong
+          >
+        </p>
+
+        <div id="lista-container"></div>
+      </div>
+
+      <!-- ========== PRESENTES MONETÁRIOS ========== -->
+      <div class="presentes-monetarios">
+        <h2 class="titulo-secao">
+          <i class="fas fa-hand-holding-heart"></i> Presentes Monetários
+        </h2>
+        <p class="sub-secao">
+          💛 Qualquer contribuição é bem-vinda com muito amor 💛
+        </p>
+
+        <div class="grid-monetario">
+          <div class="card-monetario">
+            <div class="tipo">
+              <img src="Bim.png" alt="BIM" class="icone-banco" /> BIM
+            </div>
+            <span class="numero-conta">Nr: 363367045</span>
+            <span class="numero-conta" style="font-size: 1rem"
+              >NIB: 000100000036336704557</span
+            >
+            <span class="titular"
+              ><strong>Titular:</strong> Arnaldo Muchanga </span
+            ><br />
+            <button class="copiar" onclick="copiarTexto('363367045')">
+              <i class="fas fa-copy"></i> Copiar Nr
+            </button>
+            <button
+              class="copiar"
+              onclick="copiarTexto('000100000036336704557')"
+            >
+              <i class="fas fa-copy"></i> Copiar NIB
+            </button>
+          </div>
+
+          <div class="card-monetario">
+            <div class="tipo">
+              <img src="mpesa.png" alt="M-Pesa" class="icone-banco" /> M-Pesa
+            </div>
+            <span class="numero-conta">849490848</span>
+            <span class="titular"
+              ><strong>Titular:</strong> Cacilda Mabjaia</span
+            >
+            <button class="copiar" onclick="copiarTexto('849490848')">
+              <i class="fas fa-copy"></i> Copiar
+            </button>
+          </div>
+
+          <div class="card-monetario">
+            <div class="tipo">
+              <img src="emola.png" alt="E-Mola" class="icone-banco" /> E-Mola
+            </div>
+            <span class="numero-conta">861872276</span>
+            <span class="titular"
+              ><strong>Titular:</strong> Arnaldo Muchanga</span
+            >
+            <button class="copiar" onclick="copiarTexto('861872276')">
+              <i class="fas fa-copy"></i> Copiar
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ========== INSTAGRAM ========== -->
+      <div class="instagram-area">
+        <a href="https://instagram.com/convitedouradomz" target="_blank">
+          <i class="fab fa-instagram"></i> @convitedouradomz
+        </a>
+      </div>
+
+      <!-- ========== RODAPÉ ========== -->
+      <div class="footer-lista">
+        <div class="deco-bottom">
+          <span class="line"></span>
+          <span class="star">✦</span>
+          <span class="line"></span>
+          <span class="star">✦</span>
+          <span class="line"></span>
+          <span class="star">✦</span>
+          <span class="line"></span>
+        </div>
+
+        <p class="frase-final">Com todo o nosso carinho</p>
+        <p class="creditos">
+          © 2026 · <span>Cacilda & Arnaldo </span> · Convites Dourados MZ
+        </p>
+      </div>
+    </div>
+
+    <script>
+      // ========== FUNÇÃO COPIAR (números das contas) ==========
+      function copiarTexto(texto) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard
+            .writeText(texto)
+            .then(() => mostrarFeedback("✅ Número copiado!"))
+            .catch(() => copiarFallback(texto));
+        } else {
+          copiarFallback(texto);
+        }
+      }
+
+      function copiarFallback(texto) {
+        const input = document.createElement("input");
+        input.value = texto;
+        document.body.appendChild(input);
+        input.select();
+        try {
+          document.execCommand("copy");
+          mostrarFeedback("✅ Número copiado!");
+        } catch (err) {
+          alert("❌ Não foi possível copiar. Copia manualmente: " + texto);
+        }
+        document.body.removeChild(input);
+      }
+
+      function mostrarFeedback(mensagem) {
+        const toast = document.createElement("div");
+        toast.textContent = mensagem;
+        toast.style.cssText = `
+          position: fixed;
+          bottom: 30px;
+          left: 50%;
+          transform: translateX(-50%);
+          background: #1a1a1a;
+          color: #fff;
+          padding: 14px 30px;
+          border-radius: 50px;
+          font-family: 'Cormorant Garamond', serif;
+          font-size: 1.1rem;
+          z-index: 9999;
+          box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+          border: 1px solid #C4C4C4;
+          opacity: 0;
+          transition: opacity 0.4s ease;
+        `;
+        document.body.appendChild(toast);
+        setTimeout(() => (toast.style.opacity = "1"), 50);
+        setTimeout(() => {
+          toast.style.opacity = "0";
+          setTimeout(() => toast.remove(), 400);
+        }, 2500);
+      }
+    </script>
+
+    <!-- ========== FIREBASE: Lista de presentes em tempo real ========== -->
+    <!-- ========== FIREBASE: Lista de presentes em tempo real (Firestore) ========== -->
+    <script type="module">
+      import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-app.js";
+      import {
+        getFirestore,
+        doc,
+        runTransaction,
+        onSnapshot,
+        collection,
+      } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore.js";
+
+      // Mesma configuração do convite (mesmo projeto Firebase)
+      const firebaseConfig = {
+        apiKey: "AIzaSyAsXcP98tL4l8REoZdGJtgC2w0oAMDxRcs",
+        authDomain: "casamentodoedmilsonefarida.firebaseapp.com",
+        projectId: "casamentodoedmilsonefarida",
+        storageBucket: "casamentodoedmilsonefarida.firebasestorage.app",
+        messagingSenderId: "113127738183",
+        appId: "1:113127738183:web:acf1f999d2f36e031a9a62",
+      };
+
+      const app = initializeApp(firebaseConfig);
+      const db = getFirestore(app);
+      const presentesRef = collection(db, "presentesCacildaArnaldo");
+
+      // ========== LISTA DE PRESENTES ==========
+      const categorias = [
+        {
+          titulo: "Cozinha",
+          icone: "fa-kitchen-set",
+          itens: [
+            "Geleira",
+            "Fogão de 6 bocas",
+            "Cafeteira preta",
+            "Micro-ondas preto para embutir na parede",
+            "Liquidificador de vidro preto",
+            "Processador de sumo preto",
+            "6 cadeiras e uma mesa de vidro",
+            "Panela elétrica",
+            "Panelas antiaderentes",
+            "Assadeira elétrica",
+            "Purificador de água",
+            "TV 42 polegadas",
+            "Termo aquecedor 50L",
+            "Jogo de travessas brancas",
+            "Travessa com suporte para sopa",
+          ],
+        },
+        {
+          titulo: "Sala",
+          icone: "fa-couch",
+          itens: [
+            "Sofá",
+            "TV 55/60 polegadas",
+            "Aspirador de pó",
+            "Ar condicionado 24.000 BTU",
+            "Vasos decorativos (brancos, creme e castanhos)",
+            "Mesa de vidro e cadeiras",
+            "Tapete creme",
+            "Espelho redondo",
+          ],
+        },
+        {
+          titulo: "Quarto",
+          icone: "fa-bed",
+          itens: [
+            "Banco de apoio branco",
+            "2 cabeceiras",
+            "Almofadas medicinais",
+            "Almofadas decorativas",
+            "Mantas e djuvets",
+            "Ar condicionado 18.000 BTU",
+            "Sapateira",
+            "Lençóis Queen",
+          ],
+        },
+        {
+          titulo: "Casa de Banho",
+          icone: "fa-bath",
+          itens: [
+            "Máquina de lavar",
+            "Kit lavabo",
+            "Termo aquecedor 100L",
+            "Ferro a vapor",
+            "Mop esfregão giratório com balde",
+            "Tábua de engomar",
+          ],
+        },
+        {
+          titulo: "Jardim",
+          icone: "fa-tree",
+          itens: [
+            "Mesa e cadeiras de palha",
+            "Cadeira de balanço",
+            "Rede de descanso",
+          ],
+        },
+      ];
+
+      function slug(txt) {
+        return txt
+          .normalize("NFD")
+          .replace(/[\u0300-\u036f]/g, "")
+          .toLowerCase()
+          .replace(/[^a-z0-9]+/g, "-")
+          .replace(/^-|-$/g, "");
+      }
+
+      const container = document.getElementById("lista-container");
+      categorias.forEach((cat) => {
+        const titulo = document.createElement("div");
+        titulo.className = "titulo-categoria-lista";
+        titulo.innerHTML = `<i class="fas ${cat.icone}"></i> ${cat.titulo}`;
+
+        const grid = document.createElement("div");
+        grid.className = "grid-presentes";
+
+        cat.itens.forEach((nome) => {
+          const item = document.createElement("div");
+          item.className = "item-presente";
+          item.dataset.id = slug(cat.titulo + "-" + nome);
+          item.innerHTML =
+            '<span class="nome"></span><button class="btn-escolher-presente">🎁 Escolher</button>';
+          item.querySelector(".nome").textContent = nome;
+          grid.appendChild(item);
+        });
+
+        container.append(titulo, grid);
+      });
+
+      function atualizarItem(item, info) {
+        const botao = item.querySelector(".btn-escolher-presente");
+        let tag = item.querySelector(".tag-escolhido");
+
+        if (info && info.escolhido) {
+          item.classList.add("escolhido");
+          if (botao) {
+            botao.innerHTML = '<i class="fas fa-check-circle"></i> Escolhido';
+            botao.disabled = true;
+          }
+          if (!tag) {
+            tag = document.createElement("span");
+            tag.className = "tag-escolhido";
+            item.appendChild(tag);
+          }
+          tag.textContent = "Presente já escolhido";
+        } else {
+          item.classList.remove("escolhido");
+          if (botao) {
+            botao.innerHTML = "🎁 Escolher";
+            botao.disabled = false;
+          }
+          if (tag) tag.remove();
+        }
+      }
+
+      // ========== OUVIR MUDANÇAS EM TEMPO REAL (Firestore) ==========
+      onSnapshot(
+        presentesRef,
+        (snapshot) => {
+          const dados = {};
+          snapshot.forEach((docSnap) => {
+            dados[docSnap.id] = docSnap.data();
+          });
+
+          document.querySelectorAll(".item-presente").forEach((item) => {
+            const id = item.dataset.id;
+            atualizarItem(item, dados[id]);
+          });
+        },
+        (error) => {
+          console.error("❌ Erro ao ler Firestore:", error);
+        },
+      );
+
+      // ========== FUNÇÃO PARA ESCOLHER UM PRESENTE ==========
+      window.escolherPresente = function (item) {
+        const id = item.dataset.id;
+        const nome = item.querySelector(".nome").textContent;
+
+        if (item.classList.contains("escolhido")) {
+          alert(
+            `O presente "${nome}" já foi escolhido por outro convidado. 💛\nQue tal escolheres outro?`,
+          );
+          return;
+        }
+
+        const confirmar = confirm(
+          `Confirmas a escolha de "${nome}"?\n\nDepois de confirmares, este presente fica reservado e mais ninguém o poderá escolher.`,
+        );
+        if (!confirmar) return;
+
+        const presenteDocRef = doc(db, "presentesCacildaArnaldo", id);
+
+        runTransaction(db, async (transaction) => {
+          const docSnap = await transaction.get(presenteDocRef);
+          if (docSnap.exists() && docSnap.data().escolhido) {
+            throw new Error("JA_ESCOLHIDO");
+          }
+          transaction.set(presenteDocRef, {
+            escolhido: true,
+            timestamp: Date.now(),
+          });
+        })
+          .then(() => {
+            mostrarFeedback(`🎁 Reservaste "${nome}". Muito obrigado!`);
+          })
+          .catch((erro) => {
+            if (erro.message === "JA_ESCOLHIDO") {
+              alert(
+                `Ups! Alguém acabou de reservar "${nome}" mesmo agora. 💛\nEscolhe outro presente da lista.`,
+              );
+            } else {
+              console.error(erro);
+              alert("Não foi possível reservar o presente. Tenta novamente.");
+            }
+          });
+      };
+
+      // ========== ASSOCIAR CLICK AOS BOTÕES ==========
+      document
+        .querySelectorAll(".item-presente .btn-escolher-presente")
+        .forEach((btn) => {
+          btn.addEventListener("click", function (e) {
+            e.stopPropagation();
+            const item = this.closest(".item-presente");
+            window.escolherPresente(item);
+          });
+        });
+    </script>
+  </body>
+</html>
